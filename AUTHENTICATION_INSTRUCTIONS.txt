@@ -1,0 +1,41 @@
+================================================================================
+GMAIL AUTHENTICATION INSTRUCTIONS
+================================================================================
+
+To authenticate and search your Gmail:
+
+STEP 1: Visit this URL in your browser
+--------------------------------------
+https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=519209961509-r25vl835ieomr4d0lm5o1nvbke2ka7p4.apps.googleusercontent.com&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.readonly&state=auth_state&prompt=consent&access_type=offline&redirect_uri=http%3A%2F%2Flocalhost
+
+
+STEP 2: Sign in and authorize
+------------------------------
+- Sign in with your Gmail account (boazelbom@gmail.com)
+- Click "Allow" to grant read access to your Gmail
+- You will be redirected to a localhost URL (it won't load, that's OK!)
+
+STEP 3: Copy the URL
+---------------------
+After clicking "Allow", your browser will show an error page, but the address
+bar will contain a URL that looks like:
+
+http://localhost/?code=XXXXXXXXX&scope=...
+
+Copy this ENTIRE URL from your browser's address bar.
+
+
+STEP 4: Run the authentication script
+--------------------------------------
+From your terminal/command prompt, run:
+
+  cd /mnt/c/courseAI/lesson19
+  ./venv/bin/python gmail_search.py
+
+When prompted, paste the URL you copied in Step 3.
+
+
+ALTERNATIVE: If you prefer, I can create a simplified version that uses
+a different authentication method. Let me know!
+
+================================================================================
